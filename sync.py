@@ -29,19 +29,31 @@ def parse(html, prefix, url):
             instant=(dt.datetime.fromisoformat(day).replace(tzinfo=JST)+dt.timedelta(hours=int(t[1]),minutes=int(t[2]))).isoformat()
         events.append(dict(date=day,time=raw,instant=instant,category=block[0],title=block[1],details="\n".join(block[2:])[:1200],source=url))
     return events
+from pykakasi import kakasi
 MANUAL=json.loads(Path("translations_manual.json").read_text())
-def english(text, cache):
+MEMBERS=json.loads(Path("members.json").read_text())
+KKS=kakasi()
+JP=re.compile(r"[\u3040-\u30ff\u3400-\u9fff]")
+def normalize_name(text):
+    return re.sub(r"\s+","",text).replace("崎","﨑")
+MEMBER_KEYS={normalize_name(k):v for k,v in MEMBERS.items()}
+def english(text):
     if text in MANUAL: return MANUAL[text]
-    if not re.search(r"[\u3040-\u30ff\u3400-\u9fff]",text): return text
-    if text in cache: return cache[text]
-    from deep_translator import GoogleTranslator
-    try:
-        value=GoogleTranslator(source="ja",target="en").translate(text)
-        if value and not re.search(r"[\u3040-\u30ff\u3400-\u9fff]",value): cache[text]=value; return value
-        print("Translation returned untranslated text")
-    except Exception as exc:
-        print("Translation unavailable:",type(exc).__name__)
-    return text
+    if not JP.search(text): return text
+    for name,value in sorted(MANUAL.items(),key=lambda p:-len(p[0])):
+        if JP.search(name): text=text.replace(name,value)
+    for name,value in MEMBERS.items():
+        text=text.replace(name,value)
+    return re.sub(r"[\u3040-\u30ff\u3400-\u9fff]+",lambda m:" ".join(p["hepburn"].capitalize() for p in KKS.convert(m.group())),text)
+def member_names(details):
+    lines=details.splitlines()
+    if "メンバー" not in lines: return []
+    names=[]
+    for line in lines[lines.index("メンバー")+1:]:
+        name=MEMBER_KEYS.get(normalize_name(line))
+        if not name: break
+        if name not in names: names.append(name)
+    return names
 def main():
     today=dt.datetime.now(ICT).date()
     docs=Path("docs"); docs.mkdir(exist_ok=True)
@@ -59,22 +71,24 @@ def main():
         events=[e for e in events if not e["date"].startswith(prefix)]+fresh
     events=list({(e["date"],e["time"],e["category"],e["title"]):e for e in events}.values())
     events.sort(key=lambda e:(e["date"],e["instant"] or "",e["title"]))
+    for e in events:
+        e["title_en"]=english(e["title"])
+        e["category_en"]=english(e["category"])
+        e["members"]=member_names(e["details"])
     path.write_text(json.dumps(dict(updated=dt.datetime.now(dt.timezone.utc).isoformat(),events=events),ensure_ascii=False,indent=2))
     hook=os.getenv("DISCORD_WEBHOOK_URL")
     if not hook: return
-    cachefile=docs/"translations.json"
-    cache=json.loads(cachefile.read_text()) if cachefile.exists() else {}
     groups={}
     for e in events:
         local=dt.datetime.fromisoformat(e["instant"]).astimezone(ICT) if e["instant"] else None
         day=local.date().isoformat() if local else e["date"]
         if not today.isoformat() <= day <= (today+dt.timedelta(days=7)).isoformat(): continue
         label=f"{local:%H:%M}" if local else "Time TBA"
-        cat=english(e["category"],cache)
-        title=english(e["title"],cache)
+        cat=e["category_en"]
+        title=e["title_en"]
+        if e["members"]: title+="\n👤 "+", ".join(e["members"])
         emoji={"TV":"📺","RADIO":"🎙️","MAGAZINE":"📖","LIVE":"🎤","EVENT":"📅","WEB":"💻"}.get(cat.upper(),"🌸")
         groups.setdefault(day,[]).append((local.strftime("%H:%M") if local else "",f"{emoji} **{label} · {cat}**\n{title}"))
-    cachefile.write_text(json.dumps(cache,ensure_ascii=False,indent=2))
     embeds=[]
     for i in range(8):
         day=(today+dt.timedelta(days=i)).isoformat()
