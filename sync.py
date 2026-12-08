@@ -29,13 +29,16 @@ def parse(html, prefix, url):
             instant=(dt.datetime.fromisoformat(day).replace(tzinfo=JST)+dt.timedelta(hours=int(t[1]),minutes=int(t[2]))).isoformat()
         events.append(dict(date=day,time=raw,instant=instant,category=block[0],title=block[1],details="\n".join(block[2:])[:1200],source=url))
     return events
+MANUAL=json.loads(Path("translations_manual.json").read_text())
 def english(text, cache):
+    if text in MANUAL: return MANUAL[text]
     if not re.search(r"[\u3040-\u30ff\u3400-\u9fff]",text): return text
     if text in cache: return cache[text]
     from deep_translator import GoogleTranslator
     try:
         value=GoogleTranslator(source="ja",target="en").translate(text)
-        if value: cache[text]=value; return value
+        if value and not re.search(r"[\u3040-\u30ff\u3400-\u9fff]",value): cache[text]=value; return value
+        print("Translation returned untranslated text")
     except Exception as exc:
         print("Translation unavailable:",type(exc).__name__)
     return text
