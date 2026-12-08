@@ -93,8 +93,8 @@ def main():
     for i in range(8):
         day=(today+dt.timedelta(days=i)).isoformat()
         desc="\n\n".join(v for _,v in sorted(groups.get(day,[]))) or "No scheduled events"
-        embeds.append(dict(title=dt.date.fromisoformat(day).strftime("%A, %B %d")+(" — TODAY" if i==0 else ""),description=desc if len(desc)<=680 else desc[:650]+"… (see full calendar)",color=0xD978A1))
-    payload=dict(content="🌸 **Sakurazaka46 Schedule**\nThailand time (UTC+7) · Today + 7 days\nhttps://pangda19.github.io/saku-schedule/",embeds=embeds,allowed_mentions={"parse":[]})
+        embeds.append(dict(title=dt.date.fromisoformat(day).strftime("%A, %B %d")+(" — TODAY" if i==0 else ""),description=desc if len(desc)<=680 else desc[:650]+"… (more events scheduled)",color=0xD978A1))
+    payload=dict(content="🌸 **Sakurazaka46 Schedule**\nThailand time (UTC+7) · Today + 7 days",embeds=embeds,allowed_mentions={"parse":[]})
     idfile=docs/"discord-id.txt"
     mid=os.getenv("DISCORD_MESSAGE_ID") or (idfile.read_text().strip() if idfile.exists() else "")
     res=requests.patch(hook.rstrip("/")+"/messages/"+mid,json=payload,timeout=30) if mid else requests.post(hook,params={"wait":"true"},json=payload,timeout=30)
