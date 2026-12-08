@@ -29,6 +29,16 @@ def parse(html, prefix, url):
             instant=(dt.datetime.fromisoformat(day).replace(tzinfo=JST)+dt.timedelta(hours=int(t[1]),minutes=int(t[2]))).isoformat()
         events.append(dict(date=day,time=raw,instant=instant,category=block[0],title=block[1],details="\n".join(block[2:])[:1200],source=url))
     return events
+def english(text, cache):
+    if not re.search(r"[\u3040-\u30ff\u3400-\u9fff]",text): return text
+    if text in cache: return cache[text]
+    from deep_translator import GoogleTranslator
+    try:
+        value=GoogleTranslator(source="ja",target="en").translate(text)
+        if value: cache[text]=value; return value
+    except Exception as exc:
+        print("Translation unavailable:",type(exc).__name__)
+    return text
 def main():
     today=dt.datetime.now(ICT).date()
     docs=Path("docs"); docs.mkdir(exist_ok=True)
@@ -49,18 +59,25 @@ def main():
     path.write_text(json.dumps(dict(updated=dt.datetime.now(dt.timezone.utc).isoformat(),events=events),ensure_ascii=False,indent=2))
     hook=os.getenv("DISCORD_WEBHOOK_URL")
     if not hook: return
+    cachefile=docs/"translations.json"
+    cache=json.loads(cachefile.read_text()) if cachefile.exists() else {}
     groups={}
     for e in events:
         local=dt.datetime.fromisoformat(e["instant"]).astimezone(ICT) if e["instant"] else None
         day=local.date().isoformat() if local else e["date"]
-        label=f"{local:%H:%M} TH / {e['time']} JP" if local else "All day / TBA"
-        groups.setdefault(day,[]).append((local.strftime("%H:%M") if local else "",f"{label} · {e['title']}"))
+        if not today.isoformat() <= day <= (today+dt.timedelta(days=7)).isoformat(): continue
+        label=f"{local:%H:%M}" if local else "Time TBA"
+        cat=english(e["category"],cache)
+        title=english(e["title"],cache)
+        emoji={"TV":"📺","RADIO":"🎙️","MAGAZINE":"📖","LIVE":"🎤","EVENT":"📅","WEB":"💻"}.get(cat.upper(),"🌸")
+        groups.setdefault(day,[]).append((local.strftime("%H:%M") if local else "",f"{emoji} **{label} · {cat}**\n{title}"))
+    cachefile.write_text(json.dumps(cache,ensure_ascii=False,indent=2))
     embeds=[]
     for i in range(8):
         day=(today+dt.timedelta(days=i)).isoformat()
-        desc="\n".join(v for _,v in sorted(groups.get(day,[]))) or "—"
-        embeds.append(dict(title=day+(" · Today" if i==0 else ""),description=desc[:600],color=0xD978A1))
-    payload=dict(content="🌸 Sakurazaka46 schedule · ICT / JST\nhttps://pangda19.github.io/saku-schedule/",embeds=embeds,allowed_mentions={"parse":[]})
+        desc="\n\n".join(v for _,v in sorted(groups.get(day,[]))) or "No scheduled events"
+        embeds.append(dict(title=dt.date.fromisoformat(day).strftime("%A, %B %d")+(" — TODAY" if i==0 else ""),description=desc if len(desc)<=680 else desc[:650]+"… (see full calendar)",color=0xD978A1))
+    payload=dict(content="🌸 **Sakurazaka46 Schedule**\nThailand time (UTC+7) · Today + 7 days\nhttps://pangda19.github.io/saku-schedule/",embeds=embeds,allowed_mentions={"parse":[]})
     idfile=docs/"discord-id.txt"
     mid=os.getenv("DISCORD_MESSAGE_ID") or (idfile.read_text().strip() if idfile.exists() else "")
     res=requests.patch(hook.rstrip("/")+"/messages/"+mid,json=payload,timeout=30) if mid else requests.post(hook,params={"wait":"true"},json=payload,timeout=30)
