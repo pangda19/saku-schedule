@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T01:39:02.371156+00:00",
+  "updated": "2026-12-11T18:20:31.027229+00:00",
   "events": [
     {
       "date": "2026-11-01",
@@ -1820,6 +1820,20 @@
       ]
     },
     {
+      "date": "2026-12-16",
+      "time": "19:00～",
+      "instant": "2026-12-16T19:00:00+09:00",
+      "category": "テレビ",
+      "title": "MRT宮崎放送「わけもん！！」",
+      "details": "メンバー\n松田 里奈\nMRT宮崎放送「わけもん！！」公式ホームページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202612",
+      "title_en": "MRTMiyazaki Housou「Wakemon！！」",
+      "category_en": "TV",
+      "members": [
+        "Matsuda Rina"
+      ]
+    },
+    {
       "date": "2026-12-17",
       "time": "5:20～",
       "instant": "2026-12-17T05:20:00+09:00",
@@ -2133,6 +2147,20 @@
       "time": "",
       "instant": null,
       "category": "雑誌",
+      "title": "「B.L.T.」2月号",
+      "details": "メンバー\n山川 宇衣\n「B.L.T.」公式ホームページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202612",
+      "title_en": "「B.L.T.」2Gatsugou",
+      "category_en": "Magazine",
+      "members": [
+        "Yamakawa Ui"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "time": "",
+      "instant": null,
+      "category": "雑誌",
       "title": "「FRIDAY」",
       "details": "連載「櫻撮」が掲載されています。\n「FRIDAY」の公式ホームページはコチラ",
       "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202612",
@@ -2413,6 +2441,18 @@
       "members": []
     },
     {
+      "date": "2027-01-02",
+      "time": "24:00～",
+      "instant": "2027-01-03T00:00:00+09:00",
+      "category": "テレビ",
+      "title": "NHK BS「MUSIC EXPO 2026 in TAIPEI ARENA SPECIAL EDITION」",
+      "details": "メンバー\n櫻坂46\nNHK総合「MUSIC EXPO 2026 in TAIPEI ARENA」公式ホームページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202701",
+      "title_en": "NHK BS「MUSIC EXPO 2026 in TAIPEI ARENA SPECIAL EDITION」",
+      "category_en": "TV",
+      "members": []
+    },
+    {
       "date": "2027-01-03",
       "time": "19:00～",
       "instant": "2027-01-03T19:00:00+09:00",
@@ -2475,6 +2515,20 @@
       "title_en": "Lemino – Chokosaku",
       "category_en": "Streaming",
       "members": []
+    },
+    {
+      "date": "2027-01-04",
+      "time": "",
+      "instant": null,
+      "category": "雑誌",
+      "title": "「日経エンタテインメント！」",
+      "details": "メンバー\n大園 玲\n「日経エンタテインメント！」公式ホームページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202701",
+      "title_en": "「Nikkei Entateinmento！」",
+      "category_en": "Magazine",
+      "members": [
+        "Ozono Rei"
+      ]
     },
     {
       "date": "2027-01-05",
@@ -2859,6 +2913,20 @@
       "title_en": "FRIDAY",
       "category_en": "Magazine",
       "members": []
+    },
+    {
+      "date": "2027-01-22",
+      "time": "",
+      "instant": null,
+      "category": "雑誌",
+      "title": "「VOCE」3月号",
+      "details": "メンバー\n田村 保乃\n「VOCE」公式ホームページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202701",
+      "title_en": "「VOCE」3Gatsugou",
+      "category_en": "Magazine",
+      "members": [
+        "Tamura Hono"
+      ]
     },
     {
       "date": "2027-01-22",
