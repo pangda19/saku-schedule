@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T10:00:39.908887+00:00",
+  "updated": "2026-12-15T07:45:04.390241+00:00",
   "events": [
     {
       "date": "2026-11-01",
@@ -1726,6 +1726,25 @@
       "title_en": "Lemino – Chokosaku",
       "category_en": "Streaming",
       "members": []
+    },
+    {
+      "date": "2026-12-14",
+      "time": "",
+      "instant": null,
+      "category": "雑誌",
+      "title": "「TV station」12/19号",
+      "details": "メンバー\n大沼 晶保\n小島 凪紗\n谷口 愛季\n中嶋 優月\n佐藤 愛桜\n山田 桃実\n「TV station」公式ホームページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202612",
+      "title_en": "「TV station」12/19Gou",
+      "category_en": "Magazine",
+      "members": [
+        "Onuma Akiho",
+        "Kojima Nagisa",
+        "Taniguchi Airi",
+        "Nakashima Yuzuki",
+        "Sato Neo",
+        "Yamada Momomi"
+      ]
     },
     {
       "date": "2026-12-14",
