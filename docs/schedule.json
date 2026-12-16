@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T07:45:04.390241+00:00",
+  "updated": "2026-12-16T03:46:45.690287+00:00",
   "events": [
     {
       "date": "2026-11-01",
@@ -1803,6 +1803,22 @@
       "date": "2026-12-15",
       "time": "",
       "instant": null,
+      "category": "雑誌",
+      "title": "「EX大衆」1・2月合併号",
+      "details": "メンバー\n小田倉 麗奈\n中嶋 優月\n向井 純葉\n「EX大衆」公式ホームページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202612",
+      "title_en": "「EXTaishuu」1・2Gatsu Gappeigou",
+      "category_en": "Magazine",
+      "members": [
+        "Odakura Reina",
+        "Nakashima Yuzuki",
+        "Mukai Itoha"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "time": "",
+      "instant": null,
       "category": "ファンクラブ",
       "title": "櫻坂46ファンクラブ「さくみみ」",
       "details": "櫻坂46ファンクラブラジオ「さくみみ」はコチラ\n※櫻坂46ファンクラブ会員の方限定コンテンツです。",
@@ -2076,6 +2092,18 @@
       "members": []
     },
     {
+      "date": "2026-12-21",
+      "time": "18:00～",
+      "instant": "2026-12-21T18:00:00+09:00",
+      "category": "テレビ",
+      "title": "TBS系「CDTV ライブ! ライブ! クリスマス年間ランキングFes.」",
+      "details": "メンバー\n櫻坂46\nTBS「CDTVライブ!ライブ!」公式ホームページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202612",
+      "title_en": "TBSKei「CDTV Live! Live! Kurisumasu Nenkan RankinguFes.」",
+      "category_en": "TV",
+      "members": []
+    },
+    {
       "date": "2026-12-22",
       "time": "",
       "instant": null,
@@ -2124,6 +2152,20 @@
       "details": "メンバー\n山﨑 天\n「ViVi」公式ホームページはコチラ",
       "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202612",
       "title_en": "「ViVi」2/3Gatsugou",
+      "category_en": "Magazine",
+      "members": [
+        "Yamasaki Ten"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "time": "",
+      "instant": null,
+      "category": "雑誌",
+      "title": "「週刊少年マガジン」4・5合併号",
+      "details": "メンバー\n山﨑 天\n「週刊少年マガジン」公式ホームページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202612",
+      "title_en": "「Shuukanshounen Magajin」4・5Gappeigou",
       "category_en": "Magazine",
       "members": [
         "Yamasaki Ten"
