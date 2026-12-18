@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T23:40:24.943402+00:00",
+  "updated": "2026-12-18T05:33:10.425577+00:00",
   "events": [
     {
       "date": "2026-11-01",
@@ -2026,6 +2026,20 @@
       "title_en": "16th Single『AiMUST BE』 CDKounyuusha Supesharu Oubo Chuusen Kikaku『RiaruMeet & Greet（Kobetsu Tooku Kai）』",
       "category_en": "Miito&Guriito",
       "members": []
+    },
+    {
+      "date": "2026-12-20",
+      "time": "18:00～",
+      "instant": "2026-12-20T18:00:00+09:00",
+      "category": "テレビ",
+      "title": "TBS「バナナマンのせっかくグルメ！！」",
+      "details": "メンバー\n松田 里奈\nTBS「バナナマンのせっかくグルメ！！」公式ホームページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202612",
+      "title_en": "TBS「Bananaman Nosekkaku Gurume！！」",
+      "category_en": "TV",
+      "members": [
+        "Matsuda Rina"
+      ]
     },
     {
       "date": "2026-12-20",
