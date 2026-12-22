@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T06:49:34.638467+00:00",
+  "updated": "2026-12-22T15:56:34.502794+00:00",
   "events": [
     {
       "date": "2026-11-01",
@@ -2187,6 +2187,20 @@
     },
     {
       "date": "2026-12-23",
+      "time": "08:00～",
+      "instant": "2026-12-23T08:00:00+09:00",
+      "category": "テレビ",
+      "title": "TBS「ラヴィット！」",
+      "details": "メンバー\n勝又 春\nTBS「ラヴィット！」公式ホームページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202612",
+      "title_en": "TBS「Ravitto！」",
+      "category_en": "TV",
+      "members": [
+        "Katsumata Haru"
+      ]
+    },
+    {
+      "date": "2026-12-23",
       "time": "21:00～",
       "instant": "2026-12-23T21:00:00+09:00",
       "category": "生配信",
@@ -2324,6 +2338,21 @@
     },
     {
       "date": "2026-12-26",
+      "time": "13:00～",
+      "instant": "2026-12-26T13:00:00+09:00",
+      "category": "ラジオ",
+      "title": "bayfm「KEIYOGINKO GRAND COUNTDOWN REAL」",
+      "details": "メンバー\n村井 優\n松本 和子\nbayfm「KEIYOGINKO GRAND COUNTDOWN REAL」公式ホームページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202612",
+      "title_en": "bayfm「KEIYOGINKO GRAND COUNTDOWN REAL」",
+      "category_en": "Radio",
+      "members": [
+        "Murai Yu",
+        "Matsumoto Wako"
+      ]
+    },
+    {
+      "date": "2026-12-26",
       "time": "22:00～",
       "instant": "2026-12-26T22:00:00+09:00",
       "category": "ラジオ",
@@ -2358,6 +2387,20 @@
       "category_en": "Radio",
       "members": [
         "Matono Mio"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "22:15～",
+      "instant": "2026-12-27T22:15:00+09:00",
+      "category": "テレビ",
+      "title": "テレビ東京系「有吉ぃぃeeeee！そうだ!今からお前んチでゲームしない？」",
+      "details": "メンバー\n田村 保乃\nテレビ東京「有吉ぃぃeeeee!そうだ!今からお前んチでゲームしない？」公式ホームページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202612",
+      "title_en": "TVToukyoukei「Ariyoshi Iieeeee！Souda!Imaka Rao Mae N Chi De Geemu Shinai？」",
+      "category_en": "TV",
+      "members": [
+        "Tamura Hono"
       ]
     },
     {
@@ -2463,6 +2506,18 @@
       "members": [
         "Matsuda Rina"
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "time": "23:45～",
+      "instant": "2026-12-31T23:45:00+09:00",
+      "category": "テレビ",
+      "title": "TBS系「CDTVライブ！ライブ！年越しカウントダウンFes.2026→2027」",
+      "details": "メンバー\n櫻坂46\nTBS系「CDTVライブ！ライブ！」公式ホームページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202612",
+      "title_en": "TBSKei「CDTVLive！Live！Toshikoshi KauntodaunFes.2026→2027」",
+      "category_en": "TV",
+      "members": []
     },
     {
       "date": "2026-12-31",
