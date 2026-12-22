@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T23:05:16.604211+00:00",
+  "updated": "2026-12-22T06:49:34.638467+00:00",
   "events": [
     {
       "date": "2026-11-01",
@@ -2183,6 +2183,23 @@
       "category_en": "Magazine",
       "members": [
         "Yamasaki Ten"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "time": "21:00～",
+      "instant": "2026-12-23T21:00:00+09:00",
+      "category": "生配信",
+      "title": "櫻坂チャンネル「チーム対抗！オリジナルお菓子の家作りに挑戦！【生配信】」",
+      "details": "メンバー\n田村 保乃\n森田 ひかる\n山下 瞳月\n山川 宇衣\n櫻坂チャンネル「【12/23(水)\n21:00\n～】チーム対抗！オリジナルお菓子の家作りに挑戦！【生配信】」はコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202612",
+      "title_en": "Sakurazaka Channeru「Chiimu Taikou！Orijinaru O Kashi No Kasaku Rini Chousen！【NamaStreaming】」",
+      "category_en": "NamaStreaming",
+      "members": [
+        "Tamura Hono",
+        "Morita Hikaru",
+        "Yamashita Shizuki",
+        "Yamakawa Ui"
       ]
     },
     {
