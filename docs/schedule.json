@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T00:28:46.019513+00:00",
+  "updated": "2026-12-24T08:57:48.777443+00:00",
   "events": [
     {
       "date": "2026-11-01",
@@ -2232,6 +2232,20 @@
     },
     {
       "date": "2026-12-24",
+      "time": "20:00～",
+      "instant": "2026-12-24T20:00:00+09:00",
+      "category": "生配信",
+      "title": "山﨑天Instagram「インスタライブ」",
+      "details": "メンバー\n山﨑 天\n山﨑天Instagramはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202612",
+      "title_en": "Yamasaki TenInstagram「InsutaLive」",
+      "category_en": "NamaStreaming",
+      "members": [
+        "Yamasaki Ten"
+      ]
+    },
+    {
+      "date": "2026-12-24",
       "time": "25:56～",
       "instant": "2026-12-25T01:56:00+09:00",
       "category": "テレビ",
@@ -2480,6 +2494,20 @@
       "title_en": "Sakurazaka46 Fan Club – Sakumimi",
       "category_en": "Fan Club",
       "members": []
+    },
+    {
+      "date": "2026-12-29",
+      "time": "24:10～",
+      "instant": "2026-12-30T00:10:00+09:00",
+      "category": "テレビ",
+      "title": "フジテレビ「世界で一番怖い答え」",
+      "details": "メンバー\n小島 凪紗\nフジテレビ「世界で一番怖い答え」公式ホームページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202612",
+      "title_en": "FujiTV「Sekai De Ichiban Kowai Kotae」",
+      "category_en": "TV",
+      "members": [
+        "Kojima Nagisa"
+      ]
     },
     {
       "date": "2026-12-30",
@@ -2910,6 +2938,22 @@
       "time": "",
       "instant": null,
       "category": "雑誌",
+      "title": "「20±SWEET2027 JANUARY」",
+      "details": "メンバー\n的野 美青\n向井 純葉\n佐藤 愛桜\n「20±SWEET2027 JANUARY」の詳細はコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202701",
+      "title_en": "「20±SWEET2027 JANUARY」",
+      "category_en": "Magazine",
+      "members": [
+        "Matono Mio",
+        "Mukai Itoha",
+        "Sato Neo"
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "time": "",
+      "instant": null,
+      "category": "雑誌",
       "title": "「FRIDAY」",
       "details": "連載「櫻撮」が掲載されています。\n「FRIDAY」の公式ホームページはコチラ",
       "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202701",
@@ -3073,6 +3117,21 @@
       "category_en": "Magazine",
       "members": [
         "Tamura Hono"
+      ]
+    },
+    {
+      "date": "2027-01-22",
+      "time": "",
+      "instant": null,
+      "category": "雑誌",
+      "title": "「blt graph.」vol.118",
+      "details": "メンバー\n田村 保乃\n稲熊 ひな\n「blt graph.」公式ホームページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202701",
+      "title_en": "「blt graph.」vol.118",
+      "category_en": "Magazine",
+      "members": [
+        "Tamura Hono",
+        "Inaguma Hina"
       ]
     },
     {
