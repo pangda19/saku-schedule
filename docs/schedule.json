@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T06:20:39.440207+00:00",
+  "updated": "2026-12-25T15:47:47.444384+00:00",
   "events": [
     {
       "date": "2026-11-01",
@@ -2588,6 +2588,20 @@
       "title_en": "Sakurazaka46 Fan Club – Sakumimi",
       "category_en": "Fan Club",
       "members": []
+    },
+    {
+      "date": "2027-01-01",
+      "time": "12:00～",
+      "instant": "2027-01-01T12:00:00+09:00",
+      "category": "テレビ",
+      "title": "KTS鹿児島テレビ「KTS新春特番 未来へすすメェ～鹿児島のお正月」",
+      "details": "メンバー\n大園 玲\nKTS鹿児島テレビ「KTS新春特番 未来へすすメェ～鹿児島のお正月」公式ホームページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202701",
+      "title_en": "KTSKako ShimaTV「KTSShinshun Tokuban Mirai Hesusu Mee～Kako Shima Noo Shougatsu」",
+      "category_en": "TV",
+      "members": [
+        "Ozono Rei"
+      ]
     },
     {
       "date": "2027-01-02",
