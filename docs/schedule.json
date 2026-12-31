@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T09:33:16.942812+00:00",
+  "updated": "2026-12-31T17:56:55.361419+00:00",
   "events": [
     {
       "date": "2026-11-01",
@@ -4074,6 +4074,692 @@
       "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202702",
       "title_en": "Lemino – Chokosaku",
       "category_en": "Streaming",
+      "members": []
+    },
+    {
+      "date": "2027-03-02",
+      "time": "",
+      "instant": null,
+      "category": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "details": "櫻坂46ファンクラブラジオ「さくみみ」はコチラ\n※櫻坂46ファンクラブ会員の方限定コンテンツです。",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "Sakurazaka46 Fan Club – Sakumimi",
+      "category_en": "Fan Club",
+      "members": []
+    },
+    {
+      "date": "2027-03-04",
+      "time": "5:20～",
+      "instant": "2027-03-04T05:20:00+09:00",
+      "category": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "details": "メンバー\n松田 里奈\nTBS系「THE TIME」オフィシャルサイトはこちら",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "TBS – THE TIME,",
+      "category_en": "TV",
+      "members": [
+        "Matsuda Rina"
+      ]
+    },
+    {
+      "date": "2027-03-04",
+      "time": "25:56～",
+      "instant": "2027-03-05T01:56:00+09:00",
+      "category": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "details": "メンバー\n大沼 晶保\n増本 綺良\n小島 凪紗\n谷口 愛季\n中嶋 優月\nテレビ朝日「サクラミーツ」公式Xはコチラ\n※\n大沼晶保、\n増本綺良、小島凪紗、谷口愛季、中嶋優月\nがレギュラー出演し、他メンバーの出演は公式Xをご確認ください。",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "TV Asahi – Sakura Meets",
+      "category_en": "TV",
+      "members": [
+        "Onuma Akiho",
+        "Masumoto Kira",
+        "Kojima Nagisa",
+        "Taniguchi Airi",
+        "Nakashima Yuzuki"
+      ]
+    },
+    {
+      "date": "2027-03-05",
+      "time": "",
+      "instant": null,
+      "category": "雑誌",
+      "title": "「FRIDAY」",
+      "details": "連載「櫻撮」が掲載されています。\n「FRIDAY」の公式ホームページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "FRIDAY",
+      "category_en": "Magazine",
+      "members": []
+    },
+    {
+      "date": "2027-03-05",
+      "time": "",
+      "instant": null,
+      "category": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "details": "櫻坂46ファンクラブラジオ「さくみみ」はコチラ\n※櫻坂46ファンクラブ会員の方限定コンテンツです。",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "Sakurazaka46 Fan Club – Sakumimi",
+      "category_en": "Fan Club",
+      "members": []
+    },
+    {
+      "date": "2027-03-06",
+      "time": "22:00～",
+      "instant": "2027-03-06T22:00:00+09:00",
+      "category": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "details": "※出演メンバー等の詳細は番組公式Xをご確認ください。\nTBSラジオ「TALK ABOUT」公式Xはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "TBS Radio – TALK ABOUT",
+      "category_en": "Radio",
+      "members": []
+    },
+    {
+      "date": "2027-03-07",
+      "time": "19:00～",
+      "instant": "2027-03-07T19:00:00+09:00",
+      "category": "ラジオ",
+      "title": "文化放送「櫻坂46の『さ』」",
+      "details": "メンバー\n的野 美青\n※MCは的野美青が務め、他メンバーの出演は公式Xをご確認ください。\n文化放送「櫻坂46の『さ』」公式Xはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "Bunka Hoso – Sakurazaka46 no Sa",
+      "category_en": "Radio",
+      "members": [
+        "Matono Mio"
+      ]
+    },
+    {
+      "date": "2027-03-07",
+      "time": "23:00～23:30",
+      "instant": "2027-03-07T23:00:00+09:00",
+      "category": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "details": "メンバー\n小島 凪紗\n※MCは小島凪紗が務め、他メンバーの出演は公式Xをご確認ください。\nニッポン放送「櫻坂46 こちら有楽町星空放送局」公式Xはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "Nippon Broadcasting – Sakurazaka46 Kochira Yurakucho Hoshizora Broadcasting Station",
+      "category_en": "Radio",
+      "members": [
+        "Kojima Nagisa"
+      ]
+    },
+    {
+      "date": "2027-03-07",
+      "time": "24:50～",
+      "instant": "2027-03-08T00:50:00+09:00",
+      "category": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "details": "「櫻坂46」レギュラー冠番組\nMC : 土田晃之、澤部佑(ハライチ)\nテレビ東京「そこ曲がったら、櫻坂？」公式ホームページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "TV Tokyo – Soko Magattara, Sakurazaka?",
+      "category_en": "TV",
+      "members": []
+    },
+    {
+      "date": "2027-03-07",
+      "time": "25:20～",
+      "instant": "2027-03-08T01:20:00+09:00",
+      "category": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "details": "※テレビ東京「そこ曲がったら、櫻坂？」放送終了後に配信\nLemino「そこ曲がったら、櫻坂？」配信ページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "Lemino – Soko Magattara, Sakurazaka? (Catch-up)",
+      "category_en": "Streaming",
+      "members": []
+    },
+    {
+      "date": "2027-03-07",
+      "time": "25:20～",
+      "instant": "2027-03-08T01:20:00+09:00",
+      "category": "配信",
+      "title": "Lemino「ちょこさく」",
+      "details": "※テレビ東京「そこ曲がったら、櫻坂？」放送終了後に配信\nLemino「ちょこさく」配信ページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "Lemino – Chokosaku",
+      "category_en": "Streaming",
+      "members": []
+    },
+    {
+      "date": "2027-03-09",
+      "time": "",
+      "instant": null,
+      "category": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "details": "櫻坂46ファンクラブラジオ「さくみみ」はコチラ\n※櫻坂46ファンクラブ会員の方限定コンテンツです。",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "Sakurazaka46 Fan Club – Sakumimi",
+      "category_en": "Fan Club",
+      "members": []
+    },
+    {
+      "date": "2027-03-09",
+      "time": "",
+      "instant": null,
+      "category": "誕生日",
+      "title": "稲熊 ひなの誕生日",
+      "details": "メンバー\n稲熊 ひな\n稲熊 ひなの誕生日です。",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "Inakuma HinanoBirthday",
+      "category_en": "Birthday",
+      "members": [
+        "Inaguma Hina"
+      ]
+    },
+    {
+      "date": "2027-03-10",
+      "time": "",
+      "instant": null,
+      "category": "ライブ",
+      "title": "アリーナツアー2027「タイトル未定」",
+      "details": "メンバー\n櫻坂46\n<公演情報>\nアリーナツアー2027「タイトル未定」\n【出演】\n櫻坂46\n※出演者は予告なく変更となる場合がございます。あらかじめご了承ください。\n【日程・会場】\n《愛知》クロコくんホール(日本ガイシホール)\n2027年3月10日(水)　開場17:30/開演19:00\n2027年3月11日(木)　開場17:30/開演19:00\n《大阪》 大阪城ホール\n2027年3月20日(土)　開場16:00/開演17:30\n2027年3月21日(日)　開場14:00/開演15:30\n《広島》 広島グリーンアリーナ\n2027年3月27日(土)　開場16:00/開演17:30\n2027年3月28日(日)　開場16:00/開演17:30\n《宮城》 セキスイハイムスーパーアリーナ\n2027年4月3日(土)　開場16:00/開演17:30\n2027年4月４日(日)　開場16:00/開演17:30\n《福岡》マリンメッセ福岡A館\n2027年4月10日(土)　開場16:00/開演17:30\n2027年4月11日(日)　開場16:00/開演17:30\n《埼玉》 GMOアリーナさいたま（さいたまスーパーアリーナ）※スタジアムモード\n2027年4月21日(水)　開場16:30/開演19:00\n2027年4月22日(木)　開場16:30/開演19:00\nアリーナツアー2027「タイトル未定」SPECIAL SITEはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "Ariinatsuaa2027「Taitoru Mitei」",
+      "category_en": "Live",
+      "members": []
+    },
+    {
+      "date": "2027-03-11",
+      "time": "",
+      "instant": null,
+      "category": "ライブ",
+      "title": "アリーナツアー2027「タイトル未定」",
+      "details": "メンバー\n櫻坂46\n<公演情報>\nアリーナツアー2027「タイトル未定」\n【出演】\n櫻坂46\n※出演者は予告なく変更となる場合がございます。あらかじめご了承ください。\n【日程・会場】\n《愛知》クロコくんホール(日本ガイシホール)\n2027年3月10日(水)　開場17:30/開演19:00\n2027年3月11日(木)　開場17:30/開演19:00\n《大阪》 大阪城ホール\n2027年3月20日(土)　開場16:00/開演17:30\n2027年3月21日(日)　開場14:00/開演15:30\n《広島》 広島グリーンアリーナ\n2027年3月27日(土)　開場16:00/開演17:30\n2027年3月28日(日)　開場16:00/開演17:30\n《宮城》 セキスイハイムスーパーアリーナ\n2027年4月3日(土)　開場16:00/開演17:30\n2027年4月４日(日)　開場16:00/開演17:30\n《福岡》マリンメッセ福岡A館\n2027年4月10日(土)　開場16:00/開演17:30\n2027年4月11日(日)　開場16:00/開演17:30\n《埼玉》 GMOアリーナさいたま（さいたまスーパーアリーナ）※スタジアムモード\n2027年4月21日(水)　開場16:30/開演19:00\n2027年4月22日(木)　開場16:30/開演19:00\nアリーナツアー2027「タイトル未定」SPECIAL SITEはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "Ariinatsuaa2027「Taitoru Mitei」",
+      "category_en": "Live",
+      "members": []
+    },
+    {
+      "date": "2027-03-11",
+      "time": "5:20～",
+      "instant": "2027-03-11T05:20:00+09:00",
+      "category": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "details": "メンバー\n松田 里奈\nTBS系「THE TIME」オフィシャルサイトはこちら",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "TBS – THE TIME,",
+      "category_en": "TV",
+      "members": [
+        "Matsuda Rina"
+      ]
+    },
+    {
+      "date": "2027-03-11",
+      "time": "25:56～",
+      "instant": "2027-03-12T01:56:00+09:00",
+      "category": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "details": "メンバー\n大沼 晶保\n増本 綺良\n小島 凪紗\n谷口 愛季\n中嶋 優月\nテレビ朝日「サクラミーツ」公式Xはコチラ\n※\n大沼晶保、\n増本綺良、小島凪紗、谷口愛季、中嶋優月\nがレギュラー出演し、他メンバーの出演は公式Xをご確認ください。",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "TV Asahi – Sakura Meets",
+      "category_en": "TV",
+      "members": [
+        "Onuma Akiho",
+        "Masumoto Kira",
+        "Kojima Nagisa",
+        "Taniguchi Airi",
+        "Nakashima Yuzuki"
+      ]
+    },
+    {
+      "date": "2027-03-12",
+      "time": "",
+      "instant": null,
+      "category": "雑誌",
+      "title": "「FRIDAY」",
+      "details": "連載「櫻撮」が掲載されています。\n「FRIDAY」の公式ホームページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "FRIDAY",
+      "category_en": "Magazine",
+      "members": []
+    },
+    {
+      "date": "2027-03-12",
+      "time": "",
+      "instant": null,
+      "category": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "details": "櫻坂46ファンクラブラジオ「さくみみ」はコチラ\n※櫻坂46ファンクラブ会員の方限定コンテンツです。",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "Sakurazaka46 Fan Club – Sakumimi",
+      "category_en": "Fan Club",
+      "members": []
+    },
+    {
+      "date": "2027-03-13",
+      "time": "22:00～",
+      "instant": "2027-03-13T22:00:00+09:00",
+      "category": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "details": "※出演メンバー等の詳細は番組公式Xをご確認ください。\nTBSラジオ「TALK ABOUT」公式Xはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "TBS Radio – TALK ABOUT",
+      "category_en": "Radio",
+      "members": []
+    },
+    {
+      "date": "2027-03-14",
+      "time": "19:00～",
+      "instant": "2027-03-14T19:00:00+09:00",
+      "category": "ラジオ",
+      "title": "文化放送「櫻坂46の『さ』」",
+      "details": "メンバー\n的野 美青\n※MCは的野美青が務め、他メンバーの出演は公式Xをご確認ください。\n文化放送「櫻坂46の『さ』」公式Xはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "Bunka Hoso – Sakurazaka46 no Sa",
+      "category_en": "Radio",
+      "members": [
+        "Matono Mio"
+      ]
+    },
+    {
+      "date": "2027-03-14",
+      "time": "23:00～23:30",
+      "instant": "2027-03-14T23:00:00+09:00",
+      "category": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "details": "メンバー\n小島 凪紗\n※MCは小島凪紗が務め、他メンバーの出演は公式Xをご確認ください。\nニッポン放送「櫻坂46 こちら有楽町星空放送局」公式Xはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "Nippon Broadcasting – Sakurazaka46 Kochira Yurakucho Hoshizora Broadcasting Station",
+      "category_en": "Radio",
+      "members": [
+        "Kojima Nagisa"
+      ]
+    },
+    {
+      "date": "2027-03-14",
+      "time": "24:50～",
+      "instant": "2027-03-15T00:50:00+09:00",
+      "category": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "details": "「櫻坂46」レギュラー冠番組\nMC : 土田晃之、澤部佑(ハライチ)\nテレビ東京「そこ曲がったら、櫻坂？」公式ホームページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "TV Tokyo – Soko Magattara, Sakurazaka?",
+      "category_en": "TV",
+      "members": []
+    },
+    {
+      "date": "2027-03-14",
+      "time": "25:20～",
+      "instant": "2027-03-15T01:20:00+09:00",
+      "category": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "details": "※テレビ東京「そこ曲がったら、櫻坂？」放送終了後に配信\nLemino「そこ曲がったら、櫻坂？」配信ページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "Lemino – Soko Magattara, Sakurazaka? (Catch-up)",
+      "category_en": "Streaming",
+      "members": []
+    },
+    {
+      "date": "2027-03-14",
+      "time": "25:20～",
+      "instant": "2027-03-15T01:20:00+09:00",
+      "category": "配信",
+      "title": "Lemino「ちょこさく」",
+      "details": "※テレビ東京「そこ曲がったら、櫻坂？」放送終了後に配信\nLemino「ちょこさく」配信ページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "Lemino – Chokosaku",
+      "category_en": "Streaming",
+      "members": []
+    },
+    {
+      "date": "2027-03-16",
+      "time": "",
+      "instant": null,
+      "category": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "details": "櫻坂46ファンクラブラジオ「さくみみ」はコチラ\n※櫻坂46ファンクラブ会員の方限定コンテンツです。",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "Sakurazaka46 Fan Club – Sakumimi",
+      "category_en": "Fan Club",
+      "members": []
+    },
+    {
+      "date": "2027-03-17",
+      "time": "",
+      "instant": null,
+      "category": "リリース",
+      "title": "LIVE Blu-ray BOX『SAKURAZAKA46 BACKS LIVE!! BOX 2024-2026』",
+      "details": "＜SAKURAZAKA46 BACKS LIVE!! BOX 2024-2026＞\n発売日:2027年3月17日(水)\nご予約対象期間：2026年10月14日(水)21:00 ～ 2026年12月17日(木)23:59まで\nLIVE Blu-ray BOX『SAKURAZAKA46 BACKS LIVE!! BOX 2024-2026』特設サイトはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "LIVE Blu-ray BOX『SAKURAZAKA46 BACKS LIVE!! BOX 2024-2026』",
+      "category_en": "Release",
+      "members": []
+    },
+    {
+      "date": "2027-03-18",
+      "time": "5:20～",
+      "instant": "2027-03-18T05:20:00+09:00",
+      "category": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "details": "メンバー\n松田 里奈\nTBS系「THE TIME」オフィシャルサイトはこちら",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "TBS – THE TIME,",
+      "category_en": "TV",
+      "members": [
+        "Matsuda Rina"
+      ]
+    },
+    {
+      "date": "2027-03-18",
+      "time": "25:56～",
+      "instant": "2027-03-19T01:56:00+09:00",
+      "category": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "details": "メンバー\n大沼 晶保\n増本 綺良\n小島 凪紗\n谷口 愛季\n中嶋 優月\nテレビ朝日「サクラミーツ」公式Xはコチラ\n※\n大沼晶保、\n増本綺良、小島凪紗、谷口愛季、中嶋優月\nがレギュラー出演し、他メンバーの出演は公式Xをご確認ください。",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "TV Asahi – Sakura Meets",
+      "category_en": "TV",
+      "members": [
+        "Onuma Akiho",
+        "Masumoto Kira",
+        "Kojima Nagisa",
+        "Taniguchi Airi",
+        "Nakashima Yuzuki"
+      ]
+    },
+    {
+      "date": "2027-03-19",
+      "time": "",
+      "instant": null,
+      "category": "雑誌",
+      "title": "「FRIDAY」",
+      "details": "連載「櫻撮」が掲載されています。\n「FRIDAY」の公式ホームページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "FRIDAY",
+      "category_en": "Magazine",
+      "members": []
+    },
+    {
+      "date": "2027-03-19",
+      "time": "",
+      "instant": null,
+      "category": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "details": "櫻坂46ファンクラブラジオ「さくみみ」はコチラ\n※櫻坂46ファンクラブ会員の方限定コンテンツです。",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "Sakurazaka46 Fan Club – Sakumimi",
+      "category_en": "Fan Club",
+      "members": []
+    },
+    {
+      "date": "2027-03-20",
+      "time": "",
+      "instant": null,
+      "category": "ライブ",
+      "title": "アリーナツアー2027「タイトル未定」",
+      "details": "メンバー\n櫻坂46\n<公演情報>\nアリーナツアー2027「タイトル未定」\n【出演】\n櫻坂46\n※出演者は予告なく変更となる場合がございます。あらかじめご了承ください。\n【日程・会場】\n《愛知》クロコくんホール(日本ガイシホール)\n2027年3月10日(水)　開場17:30/開演19:00\n2027年3月11日(木)　開場17:30/開演19:00\n《大阪》 大阪城ホール\n2027年3月20日(土)　開場16:00/開演17:30\n2027年3月21日(日)　開場14:00/開演15:30\n《広島》 広島グリーンアリーナ\n2027年3月27日(土)　開場16:00/開演17:30\n2027年3月28日(日)　開場16:00/開演17:30\n《宮城》 セキスイハイムスーパーアリーナ\n2027年4月3日(土)　開場16:00/開演17:30\n2027年4月４日(日)　開場16:00/開演17:30\n《福岡》マリンメッセ福岡A館\n2027年4月10日(土)　開場16:00/開演17:30\n2027年4月11日(日)　開場16:00/開演17:30\n《埼玉》 GMOアリーナさいたま（さいたまスーパーアリーナ）※スタジアムモード\n2027年4月21日(水)　開場16:30/開演19:00\n2027年4月22日(木)　開場16:30/開演19:00\nアリーナツアー2027「タイトル未定」SPECIAL SITEはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "Ariinatsuaa2027「Taitoru Mitei」",
+      "category_en": "Live",
+      "members": []
+    },
+    {
+      "date": "2027-03-20",
+      "time": "22:00～",
+      "instant": "2027-03-20T22:00:00+09:00",
+      "category": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "details": "※出演メンバー等の詳細は番組公式Xをご確認ください。\nTBSラジオ「TALK ABOUT」公式Xはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "TBS Radio – TALK ABOUT",
+      "category_en": "Radio",
+      "members": []
+    },
+    {
+      "date": "2027-03-21",
+      "time": "",
+      "instant": null,
+      "category": "ライブ",
+      "title": "アリーナツアー2027「タイトル未定」",
+      "details": "メンバー\n櫻坂46\n<公演情報>\nアリーナツアー2027「タイトル未定」\n【出演】\n櫻坂46\n※出演者は予告なく変更となる場合がございます。あらかじめご了承ください。\n【日程・会場】\n《愛知》クロコくんホール(日本ガイシホール)\n2027年3月10日(水)　開場17:30/開演19:00\n2027年3月11日(木)　開場17:30/開演19:00\n《大阪》 大阪城ホール\n2027年3月20日(土)　開場16:00/開演17:30\n2027年3月21日(日)　開場14:00/開演15:30\n《広島》 広島グリーンアリーナ\n2027年3月27日(土)　開場16:00/開演17:30\n2027年3月28日(日)　開場16:00/開演17:30\n《宮城》 セキスイハイムスーパーアリーナ\n2027年4月3日(土)　開場16:00/開演17:30\n2027年4月４日(日)　開場16:00/開演17:30\n《福岡》マリンメッセ福岡A館\n2027年4月10日(土)　開場16:00/開演17:30\n2027年4月11日(日)　開場16:00/開演17:30\n《埼玉》 GMOアリーナさいたま（さいたまスーパーアリーナ）※スタジアムモード\n2027年4月21日(水)　開場16:30/開演19:00\n2027年4月22日(木)　開場16:30/開演19:00\nアリーナツアー2027「タイトル未定」SPECIAL SITEはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "Ariinatsuaa2027「Taitoru Mitei」",
+      "category_en": "Live",
+      "members": []
+    },
+    {
+      "date": "2027-03-21",
+      "time": "19:00～",
+      "instant": "2027-03-21T19:00:00+09:00",
+      "category": "ラジオ",
+      "title": "文化放送「櫻坂46の『さ』」",
+      "details": "メンバー\n的野 美青\n※MCは的野美青が務め、他メンバーの出演は公式Xをご確認ください。\n文化放送「櫻坂46の『さ』」公式Xはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "Bunka Hoso – Sakurazaka46 no Sa",
+      "category_en": "Radio",
+      "members": [
+        "Matono Mio"
+      ]
+    },
+    {
+      "date": "2027-03-21",
+      "time": "23:00～23:30",
+      "instant": "2027-03-21T23:00:00+09:00",
+      "category": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "details": "メンバー\n小島 凪紗\n※MCは小島凪紗が務め、他メンバーの出演は公式Xをご確認ください。\nニッポン放送「櫻坂46 こちら有楽町星空放送局」公式Xはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "Nippon Broadcasting – Sakurazaka46 Kochira Yurakucho Hoshizora Broadcasting Station",
+      "category_en": "Radio",
+      "members": [
+        "Kojima Nagisa"
+      ]
+    },
+    {
+      "date": "2027-03-21",
+      "time": "24:50～",
+      "instant": "2027-03-22T00:50:00+09:00",
+      "category": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "details": "「櫻坂46」レギュラー冠番組\nMC : 土田晃之、澤部佑(ハライチ)\nテレビ東京「そこ曲がったら、櫻坂？」公式ホームページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "TV Tokyo – Soko Magattara, Sakurazaka?",
+      "category_en": "TV",
+      "members": []
+    },
+    {
+      "date": "2027-03-21",
+      "time": "25:20～",
+      "instant": "2027-03-22T01:20:00+09:00",
+      "category": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "details": "※テレビ東京「そこ曲がったら、櫻坂？」放送終了後に配信\nLemino「そこ曲がったら、櫻坂？」配信ページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "Lemino – Soko Magattara, Sakurazaka? (Catch-up)",
+      "category_en": "Streaming",
+      "members": []
+    },
+    {
+      "date": "2027-03-21",
+      "time": "25:20～",
+      "instant": "2027-03-22T01:20:00+09:00",
+      "category": "配信",
+      "title": "Lemino「ちょこさく」",
+      "details": "※テレビ東京「そこ曲がったら、櫻坂？」放送終了後に配信\nLemino「ちょこさく」配信ページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "Lemino – Chokosaku",
+      "category_en": "Streaming",
+      "members": []
+    },
+    {
+      "date": "2027-03-23",
+      "time": "",
+      "instant": null,
+      "category": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "details": "櫻坂46ファンクラブラジオ「さくみみ」はコチラ\n※櫻坂46ファンクラブ会員の方限定コンテンツです。",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "Sakurazaka46 Fan Club – Sakumimi",
+      "category_en": "Fan Club",
+      "members": []
+    },
+    {
+      "date": "2027-03-25",
+      "time": "5:20～",
+      "instant": "2027-03-25T05:20:00+09:00",
+      "category": "テレビ",
+      "title": "TBS「THE TIME,」",
+      "details": "メンバー\n松田 里奈\nTBS系「THE TIME」オフィシャルサイトはこちら",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "TBS – THE TIME,",
+      "category_en": "TV",
+      "members": [
+        "Matsuda Rina"
+      ]
+    },
+    {
+      "date": "2027-03-25",
+      "time": "25:56～",
+      "instant": "2027-03-26T01:56:00+09:00",
+      "category": "テレビ",
+      "title": "テレビ朝日「サクラミーツ」",
+      "details": "メンバー\n大沼 晶保\n増本 綺良\n小島 凪紗\n谷口 愛季\n中嶋 優月\nテレビ朝日「サクラミーツ」公式Xはコチラ\n※\n大沼晶保、\n増本綺良、小島凪紗、谷口愛季、中嶋優月\nがレギュラー出演し、他メンバーの出演は公式Xをご確認ください。",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "TV Asahi – Sakura Meets",
+      "category_en": "TV",
+      "members": [
+        "Onuma Akiho",
+        "Masumoto Kira",
+        "Kojima Nagisa",
+        "Taniguchi Airi",
+        "Nakashima Yuzuki"
+      ]
+    },
+    {
+      "date": "2027-03-26",
+      "time": "",
+      "instant": null,
+      "category": "雑誌",
+      "title": "「FRIDAY」",
+      "details": "連載「櫻撮」が掲載されています。\n「FRIDAY」の公式ホームページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "FRIDAY",
+      "category_en": "Magazine",
+      "members": []
+    },
+    {
+      "date": "2027-03-26",
+      "time": "",
+      "instant": null,
+      "category": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "details": "櫻坂46ファンクラブラジオ「さくみみ」はコチラ\n※櫻坂46ファンクラブ会員の方限定コンテンツです。",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "Sakurazaka46 Fan Club – Sakumimi",
+      "category_en": "Fan Club",
+      "members": []
+    },
+    {
+      "date": "2027-03-27",
+      "time": "",
+      "instant": null,
+      "category": "ライブ",
+      "title": "アリーナツアー2027「タイトル未定」",
+      "details": "メンバー\n櫻坂46\n<公演情報>\nアリーナツアー2027「タイトル未定」\n【出演】\n櫻坂46\n※出演者は予告なく変更となる場合がございます。あらかじめご了承ください。\n【日程・会場】\n《愛知》クロコくんホール(日本ガイシホール)\n2027年3月10日(水)　開場17:30/開演19:00\n2027年3月11日(木)　開場17:30/開演19:00\n《大阪》 大阪城ホール\n2027年3月20日(土)　開場16:00/開演17:30\n2027年3月21日(日)　開場14:00/開演15:30\n《広島》 広島グリーンアリーナ\n2027年3月27日(土)　開場16:00/開演17:30\n2027年3月28日(日)　開場16:00/開演17:30\n《宮城》 セキスイハイムスーパーアリーナ\n2027年4月3日(土)　開場16:00/開演17:30\n2027年4月４日(日)　開場16:00/開演17:30\n《福岡》マリンメッセ福岡A館\n2027年4月10日(土)　開場16:00/開演17:30\n2027年4月11日(日)　開場16:00/開演17:30\n《埼玉》 GMOアリーナさいたま（さいたまスーパーアリーナ）※スタジアムモード\n2027年4月21日(水)　開場16:30/開演19:00\n2027年4月22日(木)　開場16:30/開演19:00\nアリーナツアー2027「タイトル未定」SPECIAL SITEはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "Ariinatsuaa2027「Taitoru Mitei」",
+      "category_en": "Live",
+      "members": []
+    },
+    {
+      "date": "2027-03-27",
+      "time": "22:00～",
+      "instant": "2027-03-27T22:00:00+09:00",
+      "category": "ラジオ",
+      "title": "TBSラジオ「TALK ABOUT」",
+      "details": "※出演メンバー等の詳細は番組公式Xをご確認ください。\nTBSラジオ「TALK ABOUT」公式Xはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "TBS Radio – TALK ABOUT",
+      "category_en": "Radio",
+      "members": []
+    },
+    {
+      "date": "2027-03-28",
+      "time": "",
+      "instant": null,
+      "category": "ライブ",
+      "title": "アリーナツアー2027「タイトル未定」",
+      "details": "メンバー\n櫻坂46\n<公演情報>\nアリーナツアー2027「タイトル未定」\n【出演】\n櫻坂46\n※出演者は予告なく変更となる場合がございます。あらかじめご了承ください。\n【日程・会場】\n《愛知》クロコくんホール(日本ガイシホール)\n2027年3月10日(水)　開場17:30/開演19:00\n2027年3月11日(木)　開場17:30/開演19:00\n《大阪》 大阪城ホール\n2027年3月20日(土)　開場16:00/開演17:30\n2027年3月21日(日)　開場14:00/開演15:30\n《広島》 広島グリーンアリーナ\n2027年3月27日(土)　開場16:00/開演17:30\n2027年3月28日(日)　開場16:00/開演17:30\n《宮城》 セキスイハイムスーパーアリーナ\n2027年4月3日(土)　開場16:00/開演17:30\n2027年4月４日(日)　開場16:00/開演17:30\n《福岡》マリンメッセ福岡A館\n2027年4月10日(土)　開場16:00/開演17:30\n2027年4月11日(日)　開場16:00/開演17:30\n《埼玉》 GMOアリーナさいたま（さいたまスーパーアリーナ）※スタジアムモード\n2027年4月21日(水)　開場16:30/開演19:00\n2027年4月22日(木)　開場16:30/開演19:00\nアリーナツアー2027「タイトル未定」SPECIAL SITEはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "Ariinatsuaa2027「Taitoru Mitei」",
+      "category_en": "Live",
+      "members": []
+    },
+    {
+      "date": "2027-03-28",
+      "time": "19:00～",
+      "instant": "2027-03-28T19:00:00+09:00",
+      "category": "ラジオ",
+      "title": "文化放送「櫻坂46の『さ』」",
+      "details": "メンバー\n的野 美青\n※MCは的野美青が務め、他メンバーの出演は公式Xをご確認ください。\n文化放送「櫻坂46の『さ』」公式Xはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "Bunka Hoso – Sakurazaka46 no Sa",
+      "category_en": "Radio",
+      "members": [
+        "Matono Mio"
+      ]
+    },
+    {
+      "date": "2027-03-28",
+      "time": "23:00～23:30",
+      "instant": "2027-03-28T23:00:00+09:00",
+      "category": "ラジオ",
+      "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+      "details": "メンバー\n小島 凪紗\n※MCは小島凪紗が務め、他メンバーの出演は公式Xをご確認ください。\nニッポン放送「櫻坂46 こちら有楽町星空放送局」公式Xはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "Nippon Broadcasting – Sakurazaka46 Kochira Yurakucho Hoshizora Broadcasting Station",
+      "category_en": "Radio",
+      "members": [
+        "Kojima Nagisa"
+      ]
+    },
+    {
+      "date": "2027-03-28",
+      "time": "24:50～",
+      "instant": "2027-03-29T00:50:00+09:00",
+      "category": "テレビ",
+      "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+      "details": "「櫻坂46」レギュラー冠番組\nMC : 土田晃之、澤部佑(ハライチ)\nテレビ東京「そこ曲がったら、櫻坂？」公式ホームページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "TV Tokyo – Soko Magattara, Sakurazaka?",
+      "category_en": "TV",
+      "members": []
+    },
+    {
+      "date": "2027-03-28",
+      "time": "25:20～",
+      "instant": "2027-03-29T01:20:00+09:00",
+      "category": "配信",
+      "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+      "details": "※テレビ東京「そこ曲がったら、櫻坂？」放送終了後に配信\nLemino「そこ曲がったら、櫻坂？」配信ページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "Lemino – Soko Magattara, Sakurazaka? (Catch-up)",
+      "category_en": "Streaming",
+      "members": []
+    },
+    {
+      "date": "2027-03-28",
+      "time": "25:20～",
+      "instant": "2027-03-29T01:20:00+09:00",
+      "category": "配信",
+      "title": "Lemino「ちょこさく」",
+      "details": "※テレビ東京「そこ曲がったら、櫻坂？」放送終了後に配信\nLemino「ちょこさく」配信ページはコチラ",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "Lemino – Chokosaku",
+      "category_en": "Streaming",
+      "members": []
+    },
+    {
+      "date": "2027-03-30",
+      "time": "",
+      "instant": null,
+      "category": "ファンクラブ",
+      "title": "櫻坂46ファンクラブ「さくみみ」",
+      "details": "櫻坂46ファンクラブラジオ「さくみみ」はコチラ\n※櫻坂46ファンクラブ会員の方限定コンテンツです。\n櫻坂46とは?\nPRODUCER\nお問い合わせ／FAQ\nクッキーの詳細\nアーカイブ\n欅坂46オフィシャルサイト\nJASRAC許諾第6709411244Y45037号\nJASRAC許諾第9018170002Y31018号",
+      "source": "https://sakurazaka46.com/s/s46/media/list?ima=0000&dy=202703",
+      "title_en": "Sakurazaka46 Fan Club – Sakumimi",
+      "category_en": "Fan Club",
       "members": []
     }
   ]
